@@ -73,39 +73,29 @@
       <h2>Projects · 项目经历</h2>
       <div class="cv-entry">
         <div class="cv-entry__head">
-          <span>疲劳驾驶检测</span>
-          <span class="cv-entry__date">嵌入式 AI · 实时</span>
+          <span>端侧疲劳驾驶检测与语音预警</span>
+          <span class="cv-entry__date">嵌入式芯片设计竞赛 · 二等奖</span>
         </div>
-        <p class="cv-entry__sub">基于瑞萨 RA8D1 的端侧"采集–训练–部署"闭环 · 手写 CNN 推理</p>
+        <p class="cv-entry__sub">瑞萨 RA8D1 · C / Python · Keras</p>
         <ul class="cv-bullets">
-          <li>构建端侧数据闭环：双模固件在推理与 ROI 数据导出间切换，采集帧经串口回流 PC 增广（×5）训练 Keras CNN，再导出 C 权重数组部署回同一设备，保证训练 / 部署数据同源。</li>
-          <li>不依赖通用推理框架，在 MCU 上手写轻量 CNN 前向算子（2 卷积 + 2 池化 + 2 全连接，64×32 灰度输入），中间特征图置于外部 SDRAM；以 10 帧滑动投票 + 60% 阈值状态机抑制单帧误判，驱动 LED / DAC 语音报警。</li>
+          <li>让样本采集与板端推理共用同一套图像裁剪和缩放流程。通过串口导出 64×32 灰度图，在 PC 上训练 CNN，再将模型权重导出为 C 数组，部署回开发板。</li>
+          <li>用 C 实现卷积、最大池化、全连接和 Softmax 算子，在 MCU 上独立完成逐帧分类，将中间特征图存放在外部 SDRAM。</li>
+          <li>仅将置信度达到 0.65 的疲劳判断计入投票。以最近 40 帧中疲劳票占比达到 65% 作为报警条件之一，结合累积疲劳评分，通过 DAC 播放分级语音提示。</li>
         </ul>
         <p class="cv-repo"><a href="https://github.com/Nizhenghang/QianSai_Fatigue" rel="noopener">github.com/Nizhenghang/QianSai_Fatigue</a></p>
       </div>
       <div class="cv-entry">
         <div class="cv-entry__head">
-          <span>安路 EG4S20 智能播放系统</span>
+          <span>基于 FPGA 的 HDMI 多媒体播放系统</span>
           <span class="cv-entry__date">FPGA 创新设计竞赛 · 国家级三等奖</span>
         </div>
-        <p class="cv-entry__sub">零处理器的音视频 SoC 式 FPGA 实现 · 基础 + 扩展要求全部实现</p>
+        <p class="cv-entry__sub">安路 EG4S20 · Verilog · SDRAM · HDMI 1.4b</p>
         <ul class="cv-bullets">
-          <li>在单颗 EG4S20 内完成 TF 卡 BMP / 音乐解析、自适应缩放、16 种转场、13 种点运算、字幕、频谱与警笛合成，经 HDMI 1.4b 音视频同出，实时通路与控制全程无处理器参与。</li>
-          <li>点运算链全部以拆位加权移位实现、不占 DSP；四层叠加与命令解析支持串口屏及跨板视觉判据（火焰 / 人体在场）联动；八行验收清单于真机逐条走完。</li>
+          <li>在单颗 FPGA 上实现 TF 卡读取、图像缩放与音视频合成。将最多 4 张 BMP 图片预载至 SDRAM，轮播时直接切换帧缓冲，通过 HDMI 同步输出 640×480 画面与音乐。</li>
+          <li>让百叶窗、擦除等 10 种带状转场共用一套 30 帧进度控制电路。用移位和加法实现灰度、复古色等滤镜的加权运算，像素点运算通路不占用 DSP 模块。</li>
+          <li>在帧起点切换滤镜，避免同一帧出现两种效果。叠加频谱、状态面板、滚动字幕和告警画面，接收另一块 FPGA 的火焰与人体检测结果，联动显示应急提示。</li>
         </ul>
         <p class="cv-repo"><a href="https://github.com/Nizhenghang/2026FPGA_Anlu_1" rel="noopener">github.com/Nizhenghang/2026FPGA_Anlu_1</a></p>
-      </div>
-      <div class="cv-entry">
-        <div class="cv-entry__head">
-          <span>基于 openFPGA 的自定义 FPGA</span>
-          <span class="cv-entry__date">两级映射 · 板级验证</span>
-        </div>
-        <p class="cv-entry__sub">"物理 FPGA 承载软 FPGA fabric" 的分层可重构架构（Anlogic HX4S20）</p>
-        <ul class="cv-bullets">
-          <li>提出并实现两级映射架构：将 OpenFPGA 生成的可配置 fabric（CLB/LUT/FF、switch/connection block、CCFF 配置链）作为普通 RTL 综合进商用 EG4S20，在低成本器件上获得二次可重构能力。</li>
-          <li>用户电路映射进软 fabric 内部并由独立配置 bitstream 加载运行；wrapper 层完成时钟分频、配置加载与复位控制；板级 4 路 one-hot 流水灯验证通过，并设原生 RTL 对照实验隔离变量。</li>
-        </ul>
-        <p class="cv-repo"><a href="https://github.com/Nizhenghang/openfpga-anlogic-hx4s20-led" rel="noopener">github.com/Nizhenghang/openfpga-anlogic-hx4s20-led</a></p>
       </div>
     </section>
 

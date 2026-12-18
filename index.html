@@ -69,27 +69,19 @@
       <div class="grid">
         <article id="fatigue">
           <img src="images/projects/fatigue.jpg" width="900" height="546" alt="疲劳驾驶检测示意图">
-          <small>RA8D1 / Embedded AI</small>
-          <h3>疲劳驾驶检测</h3>
-          <p>在瑞萨 RA8D1 上实现轻量 CNN 推理，用连续 10 帧的投票结果判断疲劳状态，减少单帧误报，并通过 LED 和语音提醒驾驶员。</p>
+          <small>Renesas RA8D1 / Embedded AI</small>
+          <h3>端侧疲劳驾驶检测与语音预警</h3>
+          <p>从摄像头采集到语音预警，全程在微控制器上完成。用 C 实现轻量 CNN，逐帧分析 64×32 灰度图像。为减少单帧误报，系统先筛选高置信度的疲劳判断，再结合多帧投票和累积评分，分级播放语音提醒。</p>
           <strong>嵌入式芯片设计竞赛 · 二等奖</strong>
           <a href="https://github.com/Nizhenghang/QianSai_Fatigue" aria-label="查看疲劳驾驶检测的 GitHub 仓库">GitHub ↗</a>
         </article>
         <article id="anlu-hdmi">
           <img src="images/projects/anlu-hdmi.jpg" width="900" height="546" alt="安路 EG4S20 智能播放系统示意图">
-          <small>EG4S20 / Multimedia</small>
-          <h3>安路 EG4S20 智能播放系统</h3>
-          <p>用单颗 FPGA 读取 TF 卡中的图片和音乐，完成图像缩放、16 种转场和频谱合成，通过 HDMI 同步输出音视频，全程无需处理器。</p>
+          <small>Anlogic EG4S20 / FPGA</small>
+          <h3>基于 FPGA 的 HDMI 多媒体播放系统</h3>
+          <p>用单颗 FPGA 从 TF 卡读取图片和音乐，通过 HDMI 同步输出画面和声音。为节省片上资源，十种转场共用一套进度控制电路，灰度、复古色等滤镜用移位和加法实现，整条像素点运算通路无需 DSP 模块。</p>
           <strong>FPGA 创新设计竞赛 · 国家级三等奖</strong>
           <a href="https://github.com/Nizhenghang/2026FPGA_Anlu_1" aria-label="查看安路 EG4S20 智能播放系统的 GitHub 仓库">GitHub ↗</a>
-        </article>
-        <article id="openfpga">
-          <img src="images/projects/openfpga.jpg" width="900" height="546" alt="基于 OpenFPGA 的自定义 FPGA示意图">
-          <small>OpenFPGA / RTL</small>
-          <h3>基于 OpenFPGA 的自定义 FPGA</h3>
-          <p>将 OpenFPGA 生成的可配置逻辑阵列映射到物理 FPGA，再加载独立的配置比特流，在开发板上验证四路流水灯逻辑。</p>
-          <strong>两级映射 · 板级验证通过</strong>
-          <a href="https://github.com/Nizhenghang/openfpga-anlogic-hx4s20-led" aria-label="查看基于 OpenFPGA 的自定义 FPGA的 GitHub 仓库">GitHub ↗</a>
         </article>
       </div>
     </section>
