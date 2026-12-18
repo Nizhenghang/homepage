@@ -7,35 +7,13 @@
   <meta name="description" content="倪正航（Zhenghang Ni）的个人简历：教育背景、技能与项目实践。">
   <link rel="canonical" href="https://nizhenghang.github.io/homepage/cv/">
   <link rel="icon" type="image/svg+xml" href="../images/avatar.svg">
-  <link rel="stylesheet" href="../assets/css/main.css">
   <link rel="stylesheet" href="../assets/css/cv.css">
 </head>
 <body>
-  <header class="masthead">
-    <div class="masthead__inner">
-      <a class="masthead__title" href="../">Zhenghang Ni / Homepage</a>
-      <nav class="greedy-nav" aria-label="Main navigation">
-        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
-          <span class="navicon"></span>
-        </button>
-        <ul id="site-nav" class="nav-links">
-          <li><a href="../#news">News</a></li>
-          <li><a href="../#experience">Experience</a></li>
-          <li><a href="../#publications">Pub</a></li>
-          <li><a href="../#projects">Project</a></li>
-          <li><a href="../#blog">Blog</a></li>
-          <li><a href="../#talks">Talks</a></li>
-          <li><a href="../#reports">Reports</a></li>
-          <li><a href="../#awards">Awards</a></li>
-          <li><a href="../#services">Services</a></li>
-          <li><a href="./" class="is-active">CV</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+
 
   <div class="cv-actions">
-    <a class="cv-btn" href="../">
+    <a class="cv-btn" href="../index.html">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
       返回主页
     </a>
@@ -129,19 +107,6 @@
         </ul>
         <p class="cv-repo"><a href="https://github.com/Nizhenghang/openfpga-anlogic-hx4s20-led" rel="noopener">github.com/Nizhenghang/openfpga-anlogic-hx4s20-led</a></p>
       </div>
-      <div class="cv-entry">
-        <div class="cv-entry__head">
-          <span>FPGA 手写数字识别加速器</span>
-          <span class="cv-entry__date">板级验证通过</span>
-        </div>
-        <p class="cv-entry__sub">INT4 神经网络推理加速器（Anlogic EG4S20 / HX4S20）· 定点量化数据通路 · 三级验证闭环</p>
-        <ul class="cv-bullets">
-          <li>设计 INT4 权重 / INT8 激活 / INT32 累加的定点数据通路与参数化 P=4 并行 MAC 阵列，仅用 4 个 DSP 完成 2304→32→10 MLP 前向推理（含 ReLU 饱和与定点反量化）。</li>
-          <li>面向 BRAM 上限完成存储设计：行为级 block RAM 权重 ROM 实测占 37/64 个 9K 块（INT8 方案约需 86 块而越界）；时序收敛 Setup WNS +1045 ps、Hold WNS +14 ps、FEP = 0。</li>
-          <li>搭建 Python 整型 golden、周期精确 RTL 模型与 Icarus testbench 三级验证闭环，logits 逐位一致（max_logits_err = 0）；真实 MNIST 板级 UART 对拍 200/200 通过，50 MHz 下单图推理亚毫秒。</li>
-        </ul>
-        <p class="cv-repo"><a href="https://github.com/Nizhenghang/FPGA-Digit-Recognition" rel="noopener">github.com/Nizhenghang/FPGA-Digit-Recognition</a></p>
-      </div>
     </section>
 
     <section class="cv-section">
@@ -170,7 +135,7 @@
       <div class="cv-entry">
         <div class="cv-entry__head">
           <span>RA-Bench: Can We Defend Against AI-Generated Crisis Videos?</span>
-          <span class="cv-entry__date">ICLR 2027 · 在投</span>
+          <span class="cv-entry__date">ICLR 2027 · 已录用</span>
         </div>
         <p class="cv-entry__sub">Shuo Liang*, Yixing Ma*, Pengfei Zhou*§, …, Zhenghang Ni（第 11 作者）, … · 35 位作者 / 19 家机构</p>
         <ul class="cv-bullets">
@@ -182,18 +147,8 @@
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="footer__inner">
-      <div class="footer__follow">
-        <span>Follow:</span>
-        <a href="https://github.com/Nizhenghang" rel="noopener">GitHub</a>
-        <a href="mailto:24009180032@stu.xidian.edu.cn">Email</a>
-      </div>
-      <div>© 2026 Zhenghang Ni 倪正航</div>
-    </div>
-  </footer>
 
-  <script src="../assets/js/main.js"></script>
+
   <script src="../assets/js/cv.js"></script>
 </body>
 </html>

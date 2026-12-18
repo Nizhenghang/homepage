@@ -27,259 +27,85 @@
   }
   </script>
 </head>
-<body>
-  <header class="masthead">
-    <div class="masthead__inner">
-      <a class="masthead__title" href="#top">Zhenghang Ni / Homepage</a>
-      <nav class="greedy-nav" aria-label="Main navigation">
-        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
-          <span class="navicon"></span>
-        </button>
-        <ul id="site-nav" class="nav-links">
-          <li><a href="#news">News</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#publications">Pub</a></li>
-          <li><a href="#projects">Project</a></li>
-          <li><a href="#blog">Blog</a></li>
-          <li><a href="#talks">Talks</a></li>
-          <li><a href="#reports">Reports</a></li>
-          <li><a href="#awards">Awards</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="cv/">CV</a></li>
-        </ul>
-      </nav>
-    </div>
+<body id="top">
+  <header>
+    <nav aria-label="主导航">
+      <a class="brand" href="#top">Zhenghang Ni</a>
+      <a href="#publications">论文</a>
+      <a href="#projects">项目</a>
+      <a href="#awards">荣誉</a>
+      <a class="button" href="cv/">简历 ↗</a>
+    </nav>
   </header>
-
-  <div id="top" class="layout">
-    <aside class="sidebar">
-      <div class="author-card">
-        <img class="author__avatar" src="images/avatar.jpg" alt="倪正航 Zhenghang Ni 的照片" width="175" height="175">
-        <h3 class="author__name">Zhenghang Ni 倪正航</h3>
-        <p class="author__bio">芯光无限</p>
-        <div class="author__urls-wrapper">
-          <button class="follow-btn" aria-expanded="false">
-            Follow
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-          </button>
-          <ul class="author__urls">
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              <span>China · 中国</span>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
-              <a href="mailto:24009180032@stu.xidian.edu.cn">Email</a>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              <a href="tel:+8618300615388">18300615388</a>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-              <a href="https://github.com/Nizhenghang" rel="noopener">GitHub</a>
-            </li>
-          </ul>
+  <main>
+    <section id="about">
+      <img class="portrait" src="images/avatar.jpg" width="176" height="176" alt="倪正航">
+      <div>
+        <h1>倪正航 <span lang="en">Zhenghang Ni</span></h1>
+        <p id="experience"><a href="https://www.xidian.edu.cn/">西安电子科技大学</a> · 电子工程学院 · 电子信息工程 2024 级本科生</p>
+        <p>我关注边缘 AI 和可重构计算，喜欢把算法放到真实硬件上运行。我在微控制器上做疲劳驾驶检测，用 FPGA 处理音视频，也参与了 AI 生成危机视频的取证研究。</p>
+        <div class="links">
+          <a href="mailto:24009180032@stu.xidian.edu.cn">邮箱 ↗</a>
+          <a href="https://github.com/Nizhenghang">GitHub ↗</a>
+          <a href="cv/resume.pdf" download>下载简历 ↓</a>
         </div>
       </div>
-    </aside>
-
-    <article class="page">
-      <h1 class="main-heading">Hi there <span class="wave" aria-hidden="true">👋</span> Welcome to my Homepage!</h1>
-
-      <section id="about" aria-label="About">
-        <p>你好，我是<strong>倪正航</strong>，一名在校学生，也是一名持续探索中的创造者。我相信<strong>学习最好的方式是动手做</strong>，所以这个主页本身就是一次实验。</p>
-        <p>我对<strong>人工智能与电子信息</strong>都抱有浓厚兴趣，喜欢把抽象的概念变成具体可用的工具，近期主要在 <strong>FPGA</strong> 与嵌入式系统上做端到端的实现。</p>
-        <p>目前我正在系统性地打磨自己的工程能力，同时保持对未知领域的好奇心。如果你也对创造感兴趣，欢迎一起聊聊，或来信讨论项目合作与各种机会。</p>
-        <div class="interests">
-          <p class="interests__label">Research Interests</p>
-          <ul class="chips">
-            <li>Edge AI</li>
-            <li>Embedded AI</li>
-            <li>FPGA</li>
-            <li>Embedded Linux</li>
-            <li>Multimodal Sensing</li>
-            <li>Privacy</li>
-          </ul>
+    </section>
+    <section id="publications">
+      <h2>论文 <small>Publications</small></h2>
+      <article class="paper">
+        <div class="venue">ICLR 2027 · 已录用</div>
+        <h3 lang="en">RA-Bench: Can We Defend Against AI-Generated Crisis Videos?</h3>
+        <p class="authors">Shuo Liang*, Yixing Ma*, Pengfei Zhou*§, …, <strong>Zhenghang Ni</strong>, … · 35 位作者，19 家机构</p>
+        <p>我们用 1,830 条真实危机事件视频作为起点，让 9 个视频生成模型续写出 16,056 条视频，测试人和检测器能否识别生成内容。其中 633 条生成视频骗过了全部 5 名评审。</p>
+        <div class="links">
+          <a href="https://ra-bench-crisis-video.yxgma811120.chatgpt.site/ra-bench-paper.pdf">论文 PDF ↗</a>
+          <a href="https://ra-bench-crisis-video.yxgma811120.chatgpt.site/">项目主页 ↗</a>
         </div>
-      </section>
-
-      <section id="news">
-        <h2>News</h2>
-        <div class="news-box">
-          <ul class="news-list">
-            <li class="empty">To be updated.</li>
-          </ul>
-        </div>
-      </section>
-
-      <section id="experience">
-        <h2>Experience</h2>
-        <ol class="timeline">
-          <li>
-            <span class="xp-date">2024.09 – Present</span>
-            <div class="xp-head">
-              <img class="xp-logo" src="images/xdu.png" alt="Xidian University 校徽" width="44" height="44">
-              <h3><a href="https://www.xidian.edu.cn/" rel="noopener">Xidian University</a></h3>
-            </div>
-            <p class="xp-role">Undergraduate Student · 电子信息工程专业</p>
-            <p class="xp-detail">电子工程学院 · School of Electronic Engineering · 2024 级</p>
-          </li>
-        </ol>
-      </section>
-
-      <section id="publications">
-        <h2>Publications</h2>
-        <div class="pub-button-container" role="group" aria-label="Publication views">
-          <button class="pub-button active" data-view="core-publications" aria-pressed="true">Core Publications</button>
-          <button class="pub-button" data-view="full-publications" aria-pressed="false">Full Publications List</button>
-        </div>
-        <div id="core-publications" class="publication-view">
-          <div class="card">
-            <div class="card__body">
-              <strong class="card__title">RA-Bench: Can We Defend Against AI-Generated Crisis Videos?</strong>
-              <span class="card__authors">Shuo Liang*, Yixing Ma*, Pengfei Zhou*§, …, <strong>Zhenghang Ni 倪正航</strong>, … · 35 位作者 / 19 家机构</span>
-              <p class="card__desc">面向 AI 生成危机视频的视频取证基准：以 <strong>1,830</strong> 条真实危机事件视频为锚点，9 个生成器从同一首帧与提示生成 <strong>16,056</strong> 条配对续写视频（共 17,886 条、10 类社会风险），系统评测检测器、人类感知与传播链变换，揭示检测器泛化、人工评审与传播链三类失效。</p>
-              <span class="card__venue">ICLR 2027</span><span class="pill pill--blue">在投</span>
-              <span class="card__links"><a href="https://ra-bench-crisis-video.yxgma811120.chatgpt.site/" rel="noopener">Project Page</a><a href="https://ra-bench-crisis-video.yxgma811120.chatgpt.site/ra-bench-paper.pdf" rel="noopener">Paper</a></span>
-            </div>
-          </div>
-        </div>
-        <div id="full-publications" class="publication-view" hidden>
-          <div class="card">
-            <div class="card__body">
-              <strong class="card__title">RA-Bench: Can We Defend Against AI-Generated Crisis Videos?</strong>
-              <span class="card__authors">Shuo Liang*, Yixing Ma*, Pengfei Zhou*§, …, <strong>Zhenghang Ni 倪正航</strong>, … · 35 位作者 / 19 家机构</span>
-              <p class="card__desc">面向 AI 生成危机视频的视频取证基准：以 <strong>1,830</strong> 条真实危机事件视频为锚点，9 个生成器从同一首帧与提示生成 <strong>16,056</strong> 条配对续写视频（共 17,886 条、10 类社会风险），系统评测检测器、人类感知与传播链变换，揭示检测器泛化、人工评审与传播链三类失效。</p>
-              <span class="card__venue">ICLR 2027</span><span class="pill pill--blue">在投</span>
-              <span class="card__links"><a href="https://ra-bench-crisis-video.yxgma811120.chatgpt.site/" rel="noopener">Project Page</a><a href="https://ra-bench-crisis-video.yxgma811120.chatgpt.site/ra-bench-paper.pdf" rel="noopener">Paper</a></span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="projects">
-        <h2>Projects</h2>
-
-        <div class="card">
-          <div class="card__media">
-            <img src="images/projects/fatigue.jpg" alt="疲劳驾驶检测：摄像头与轻量化 CNN 实时监测示意" loading="lazy" width="900" height="546">
-          </div>
-          <div class="card__body">
-            <strong class="card__title">疲劳驾驶检测</strong>
-            <span class="card__authors"><strong>倪正航 Zhenghang Ni</strong></span>
-            <p class="card__desc">基于瑞萨 <strong>RA8D1</strong>，部署轻量化 CNN 卷积神经网络，实现对驾驶员疲劳状态的实时检测。</p>
-            <span class="card__venue">Embedded AI · Realtime</span><span class="pill pill--rose">嵌入式芯片设计竞赛二等奖</span>
-            <span class="card__links"><a href="https://github.com/Nizhenghang/QianSai_Fatigue" rel="noopener">GitHub</a></span>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card__media">
-            <img src="images/projects/anlu-hdmi.jpg" alt="安路 EG4S20 智能播放系统：单颗 FPGA 经 HDMI 输出图片轮播与频谱示意" loading="lazy" width="900" height="546">
-          </div>
-          <div class="card__body">
-            <strong class="card__title">安路 EG4S20 智能播放系统</strong>
-            <span class="card__authors"><strong>倪正航 Zhenghang Ni</strong></span>
-            <p class="card__desc">单颗安路 <strong>EG4S20</strong> 内完成 TF 卡图片与音乐解析、自适应缩放、<strong>16</strong> 种转场、<strong>13</strong> 种点运算、字幕与频谱合成，经 <strong>HDMI 1.4b</strong> 音视频同出；实时通路与控制全程无处理器参与。</p>
-            <span class="card__venue">FPGA · Multimedia</span><span class="pill pill--rose">FPGA 创新设计竞赛三等奖</span>
-            <span class="card__links"><a href="https://github.com/Nizhenghang/2026FPGA_Anlu_1" rel="noopener">GitHub</a></span>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card__media">
-            <img src="images/projects/openfpga.jpg" alt="openFPGA：物理 FPGA 承载软 FPGA Fabric 的两级映射示意" loading="lazy" width="900" height="546">
-          </div>
-          <div class="card__body">
-            <strong class="card__title">基于 openFPGA 的自定义 FPGA</strong>
-            <span class="card__authors"><strong>倪正航 Zhenghang Ni</strong></span>
-            <p class="card__desc">物理 FPGA 承载软 FPGA Fabric，软 FPGA 再承载用户流水灯逻辑，形成两级映射的分层架构。</p>
-            <span class="card__venue">FPGA · Prototype</span>
-            <span class="card__links"><a href="https://github.com/Nizhenghang/openfpga-anlogic-hx4s20-led" rel="noopener">GitHub</a></span>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="card__media">
-            <img src="images/projects/mnist.jpg" alt="FPGA 手写数字识别加速器：INT4 量化 MLP 推理示意" loading="lazy" width="900" height="546">
-          </div>
-          <div class="card__body">
-            <strong class="card__title">FPGA 手写数字识别加速器</strong>
-            <span class="card__authors"><strong>倪正航 Zhenghang Ni</strong></span>
-            <p class="card__desc">在安路 <strong>EG4S20 / HX4S20</strong> 上实现 INT4 量化 MLP 推理核心（48×48 → 32 → 10），MNIST 实测约 <strong>94.87%</strong>；RTL 与黄金模型一致，板级 200/200 帧验证通过。</p>
-            <span class="card__venue">FPGA · Edge Inference</span><span class="pill pill--rose">板级验证</span>
-            <span class="card__links"><a href="https://github.com/Nizhenghang/FPGA-Digit-Recognition" rel="noopener">GitHub</a></span>
-          </div>
-        </div>
-      </section>
-
-      <section id="blog">
-        <h2>Blog</h2>
-        <p class="empty">To be updated.</p>
-      </section>
-
-      <section id="talks">
-        <h2>Talks</h2>
-        <p class="empty">To be updated.</p>
-      </section>
-
-      <section id="reports">
-        <h2>Reports</h2>
-        <p class="empty">To be updated.</p>
-      </section>
-
-      <section id="awards">
-        <h2>Awards</h2>
-        <ul class="icon-list">
-          <li>
-            <span class="award-ico">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
-            </span>
-            <div>
-              <strong>全国大学生数学竞赛 · 省级一等奖</strong>
-              <span class="award-meta">National College Student Mathematics Competition · Provincial First Prize</span>
-            </div>
-          </li>
-          <li>
-            <span class="award-ico award-ico--rose">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
-            </span>
-            <div>
-              <strong>全国大学生嵌入式芯片设计竞赛 · 二等奖</strong>
-              <span class="award-meta">National College Student Embedded Chip Design Competition · Second Prize · 获奖项目：<a href="#projects">疲劳驾驶检测</a></span>
-            </div>
-          </li>
-          <li>
-            <span class="award-ico award-ico--rose">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
-            </span>
-            <div>
-              <strong>全国大学生FPGA创新设计竞赛 · 国家级三等奖</strong>
-              <span class="award-meta">National College Student FPGA Innovation Design Competition · National Third Prize · 获奖项目：<a href="#projects">安路 EG4S20 智能播放系统</a></span>
-            </div>
-          </li>
-        </ul>
-      </section>
-
-      <section id="services">
-        <h2>Services</h2>
-        <p class="empty">To be updated.</p>
-      </section>
-    </article>
-  </div>
-
-  <footer class="footer">
-    <div class="footer__inner">
-      <div class="footer__follow">
-        <span>Follow:</span>
-        <a href="https://github.com/Nizhenghang" rel="noopener">GitHub</a>
-        <a href="mailto:24009180032@stu.xidian.edu.cn">Email</a>
+      </article>
+    </section>
+    <section id="projects">
+      <h2>精选项目 <small>Projects</small></h2>
+      <div class="grid">
+        <article id="fatigue">
+          <img src="images/projects/fatigue.jpg" width="900" height="546" alt="疲劳驾驶检测示意图">
+          <small>RA8D1 / Embedded AI</small>
+          <h3>疲劳驾驶检测</h3>
+          <p>在瑞萨 RA8D1 上实现轻量 CNN 推理，用连续 10 帧的投票结果判断疲劳状态，减少单帧误报，并通过 LED 和语音提醒驾驶员。</p>
+          <strong>嵌入式芯片设计竞赛 · 二等奖</strong>
+          <a href="https://github.com/Nizhenghang/QianSai_Fatigue" aria-label="查看疲劳驾驶检测的 GitHub 仓库">GitHub ↗</a>
+        </article>
+        <article id="anlu-hdmi">
+          <img src="images/projects/anlu-hdmi.jpg" width="900" height="546" alt="安路 EG4S20 智能播放系统示意图">
+          <small>EG4S20 / Multimedia</small>
+          <h3>安路 EG4S20 智能播放系统</h3>
+          <p>用单颗 FPGA 读取 TF 卡中的图片和音乐，完成图像缩放、16 种转场和频谱合成，通过 HDMI 同步输出音视频，全程无需处理器。</p>
+          <strong>FPGA 创新设计竞赛 · 国家级三等奖</strong>
+          <a href="https://github.com/Nizhenghang/2026FPGA_Anlu_1" aria-label="查看安路 EG4S20 智能播放系统的 GitHub 仓库">GitHub ↗</a>
+        </article>
+        <article id="openfpga">
+          <img src="images/projects/openfpga.jpg" width="900" height="546" alt="基于 OpenFPGA 的自定义 FPGA示意图">
+          <small>OpenFPGA / RTL</small>
+          <h3>基于 OpenFPGA 的自定义 FPGA</h3>
+          <p>将 OpenFPGA 生成的可配置逻辑阵列映射到物理 FPGA，再加载独立的配置比特流，在开发板上验证四路流水灯逻辑。</p>
+          <strong>两级映射 · 板级验证通过</strong>
+          <a href="https://github.com/Nizhenghang/openfpga-anlogic-hx4s20-led" aria-label="查看基于 OpenFPGA 的自定义 FPGA的 GitHub 仓库">GitHub ↗</a>
+        </article>
       </div>
-      <div>© 2026 Zhenghang Ni 倪正航 · Style after <a href="https://github.com/academicpages/academicpages.github.io" rel="noopener">AcademicPages</a> &amp; <a href="https://wd7ang.github.io/" rel="noopener">WowPage</a>.</div>
-    </div>
+    </section>
+    <section id="awards">
+      <h2>竞赛荣誉 <small>Awards</small></h2>
+      <ul>
+        <li>全国大学生数学竞赛 <strong>省级一等奖</strong></li>
+        <li><a href="#fatigue">全国大学生嵌入式芯片设计竞赛</a> <strong>二等奖</strong></li>
+        <li><a href="#anlu-hdmi">全国大学生 FPGA 创新设计竞赛</a> <strong>国家级三等奖</strong></li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <span>© 2026 Zhenghang Ni</span>
+    <a href="tel:+8618300615388">18300615388</a>
+    <a href="#top">回到顶部 ↑</a>
   </footer>
-
-  <script src="assets/js/main.js"></script>
 </body>
 </html>
